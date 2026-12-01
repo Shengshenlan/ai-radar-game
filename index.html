@@ -181,7 +181,7 @@
       <div class="grid grid-cols-2 gap-3 text-xs">
         <div class="border border-[#1d6b4c]/40 bg-[#f1f8f4] p-2.5 space-y-0.5">
           <div class="font-bold text-[#1d6b4c]">← 左滑 / A 键</div>
-          <div class="text-[#3f3c35]">判为「拟真人风格」</div>
+          <div class="text-[#3f3c35]">判为「真人风格」</div>
         </div>
         <div class="border border-[#c43627]/40 bg-[#fdf3f2] p-2.5 space-y-0.5">
           <div class="font-bold text-[#c43627]">→ 右滑 / D 键</div>
@@ -253,7 +253,7 @@
         <article id="feedCard" class="feed-card w-full paper-box p-4 relative overflow-hidden cursor-grab active:cursor-grabbing">
           <!-- Drag Stamp Hints -->
           <div id="hintHuman" class="pointer-events-none absolute top-4 left-4 z-30 stamp-seal text-[#1d6b4c] bg-[#fffdf8]/95 font-bold text-xs opacity-0 transition-opacity">
-            判为拟真人风格
+            判为真人风格
           </div>
           <div id="hintAI" class="pointer-events-none absolute top-4 right-4 z-30 stamp-seal text-[#c43627] bg-[#fffdf8]/95 font-bold text-xs opacity-0 transition-opacity">
             疑似AI生成
@@ -306,7 +306,7 @@
       <!-- Bottom Decision Buttons -->
       <div class="grid grid-cols-2 gap-3 pt-0.5">
         <button id="btnHuman" type="button" class="btn-paper py-3 px-3 border-[#1d6b4c] text-[#1d6b4c] hover:bg-[#eef7f2] flex flex-col items-center justify-center">
-          <span class="text-sm sm:text-base font-bold">拟真人风格</span>
+          <span class="text-sm sm:text-base font-bold">真人风格</span>
           <span class="font-mono-cn text-[10px] text-[#575248] mt-0.5">左滑 / ← / A</span>
         </button>
         <button id="btnAI" type="button" class="btn-paper py-3 px-3 border-[#c43627] text-[#c43627] hover:bg-[#fdf1ef] flex flex-col items-center justify-center">
@@ -394,7 +394,7 @@
           </select>
           <select id="qAnswer" class="w-full px-2 py-1.5 bg-[#fffdf8] border border-[#bfb6a4] focus:outline-none focus:border-[#1c1b18]">
             <option value="ai">答案：纯AI味儿</option>
-            <option value="human">答案：拟真人风格</option>
+            <option value="human">答案：真人风格</option>
           </select>
         </div>
 
@@ -706,7 +706,7 @@
     "handle": "@wang_bugfix",
     "text": "草 刚才把测试库密码配到线上环境了 还好没权限删表 不然今晚直接拎包跑路 心脏现在还在突突跳",
     "reason": "空格断句、排查时的具体反应和突然收尾，让这条推文读起来像随手发的吐槽。",
-    "vendor": "谷歌"
+    "vendor": "真人"
   },
   {
     "id": "x_hu_2",
@@ -716,7 +716,7 @@
     "handle": "@ali_no_coffee",
     "text": "笑死 刚出地铁口就下暴雨 伞还在公司工位上躺着 我真是大聪明",
     "reason": "「大聪明」式自嘲和短句让这条吐槽有口语感。",
-    "vendor": "谷歌"
+    "vendor": "真人"
   },
   {
     "id": "x_hu_3",
@@ -726,7 +726,7 @@
     "handle": "@css_is_hard",
     "text": "谁发明的居中对齐啊 调了四十分钟发现父元素写了 display: inline 我去买瓶冰红茶冷静一下",
     "reason": "具体的排查翻车细节，加上「买瓶冰红茶冷静一下」的突然转折，像是在随口复盘。",
-    "vendor": "谷歌"
+    "vendor": "真人"
   },
   {
     "id": "md_ai_1",
@@ -766,7 +766,7 @@
     "title": "README.md",
     "text": "# 房租水电分摊脚本\n\n合租室友老算错电费，顺手写了个脚本。\n\n## 怎么跑\n```bash\npython3 calc.py 2026-11.csv\n```\n\n## 已知坑点\n- 电表读数别填负数，没写校验会直接炸\n- 客厅空调费默认按3人平摊，写死在第 42 行，自己改一下",
     "reason": "具体行号和没写校验的说明，让这段 README 像留给下一位维护者的手记。",
-    "vendor": "谷歌"
+    "vendor": "真人"
   },
   {
     "id": "md_hu_2",
@@ -776,7 +776,7 @@
     "title": "2026-11-22-notes.md",
     "text": "# 这周干的杂活\n\n- 周二把导出 Excel 乱码修了（原来是少了个 UTF-8 BOM，查了一下午）\n- 周四跟老李对完接口，字段名从 `userId` 改成 `uid` 了，记得同步给安卓\n- 下周先把搜索卡顿看下，实在不行就加个防抖糊弄过去",
     "reason": "UTF-8 BOM、同事名字和「糊弄过去」的措辞，给排查笔记增加了具体语境。",
-    "vendor": "谷歌"
+    "vendor": "真人"
   },
   {
     "id": "md_hu_3",
@@ -786,7 +786,7 @@
     "title": "DEPLOY.md",
     "text": "# 千万别忘了这三步\n\n1. 先停掉 nginx 再更新证书，不然 80 端口被占着会报错\n2. 数据库备份脚本放在 `/home/ops/bak.sh`，每周日凌晨3点跑\n3. 千万别手贱升级服务器上的 node，老项目只认 v16",
     "reason": "「千万别手贱升级」和「只认 v16」把情绪和版本限制写在了一起，像值班交接。",
-    "vendor": "谷歌"
+    "vendor": "真人"
   },
   {
     "id": "web_ai_1",
@@ -862,7 +862,7 @@
     ],
     "text": "素白底色 + 简单导航 + 实在的个人说明，没有任何渐变和浮夸口号。",
     "reason": "排版克制，「凑合用吧」的措辞随意，功能名也很具体。",
-    "vendor": "谷歌"
+    "vendor": "真人"
   },
   {
     "id": "web_hu_2",
@@ -881,7 +881,7 @@
     ],
     "text": "米色纸感排版 + 极度具体的筛选标准（七点前开门、周二休）。",
     "reason": "具体营业时间和带口语的说明，让页面更像服务社区的小站。",
-    "vendor": "谷歌"
+    "vendor": "真人"
   },
   {
     "id": "web_hu_3",
@@ -900,7 +900,7 @@
     ],
     "text": "直奔主题的实用工具页，甚至把已知 bug 直接写在副标题里。",
     "reason": "页面直接交代工具用途，也保留了「单元格带换行会错位，下周修」这样的限制说明。",
-    "vendor": "谷歌"
+    "vendor": "真人"
   },
   {
     "id": "zh_ai_1",
@@ -944,7 +944,7 @@
     "title": "30岁以后转行做程序员还来得及吗？",
     "text": "利益相关，29岁半从机械转的前端，现在干了三年，说点大实话。\n\n先别听培训班画大饼，也别一上来就看什么底层原理。我当时最大的坎根本不是写代码，而是简历根本过不了初筛——投了一百多份，真正约面试的就七八家，其中还有两家去了发现是招外包驻场。\n\n最后能入行纯属运气好，碰上一家做工业软件的小公司，老板看我以前画过 CAD 图，觉得能听懂客户说啥，给了个不高不低的薪资就进去了。如果你现在存款够撑半年、能接受第一份工资比之前低，可以试试；要是背着房贷指望三个月月入两万，劝你趁早打消念头。",
     "reason": "年龄、投递数量和 CAD 经历等细节，让求职叙述有具体语境。",
-    "vendor": "谷歌"
+    "vendor": "真人"
   },
   {
     "id": "zh_hu_2",
@@ -955,7 +955,7 @@
     "title": "自己在家做手冲咖啡真的比外面买省钱吗？",
     "text": "省个屁，我算给你听。\n\n一开始我也以为买个几十块的滤杯就能省钱。结果先花了 280 买手摇磨豆机，摇了一个月手腕疼，一咬牙换了 1600 的电磨；后来又嫌豆子不够香，开始买 120 块半磅的瑰夏，喝着喝着觉得水温不稳，又买了 400 的温控壶。\n\n昨天粗略翻了下淘宝账单，这两年器材加豆子花了快七千。如果我老老实实每天喝 9.9 的瑞幸，够我喝两年还不用洗杯子。当然，早起闻到豆子刚磨开那一下确实爽，就当花钱买玩具了。",
     "reason": "具体的价格清单和「9.9 瑞幸不用洗杯子」的对比，让取舍更直观。",
-    "vendor": "谷歌"
+    "vendor": "真人"
   },
   {
     "id": "zh_hu_3",
@@ -966,7 +966,7 @@
     "title": "如何看待现在年轻人越来越喜欢在周末“什么都不干”？",
     "text": "哪有那么复杂，单纯就是累了呗。\n\n周一到周五每天光回复工作群里那些“收到”“好的辛苦了”就已经把社交电量耗光了。到了周六，一想到出门要洗头、化妆、坐四十分钟地铁、去网红店排队一小时吃顿死贵的饭，我就浑身难受。\n\n不如点份黄焖鸡，把手机调成静音，盖着被子把以前看过三遍的《武林外传》再放一遍。别人觉得虚度光阴，我觉得这才是真正属于我的两天。",
     "reason": "洗头、排队、黄焖鸡和《武林外传》等日常细节，让叙述有现场感。",
-    "vendor": "谷歌"
+    "vendor": "真人"
   },
   {
     "id": "ia_ai_1",
@@ -1038,7 +1038,7 @@
     "title": "第 14 天练习画手",
     "text": "之前画手老把比例画崩，今天对照自己左手重新练了一遍，总算看着顺眼点了。",
     "reason": "配文用语自然，插画放大后可以看清五根手指。",
-    "vendor": "谷歌"
+    "vendor": "真人"
   },
   {
     "id": "ia_hu_2",
@@ -1050,7 +1050,7 @@
     "title": "公司楼下的小咖啡店",
     "text": "老板换了块新招牌，美式还是15块一杯。顺手画张小涂鸦记一下。",
     "reason": "插画中的招牌拼写清晰，杯柄连接正常，配文也比较口语化。",
-    "vendor": "谷歌"
+    "vendor": "真人"
   },
   {
     "id": "ia_hu_3",
@@ -1062,7 +1062,7 @@
     "title": "赶在天黑前看了一眼海",
     "text": "风吹得头发乱飞，手机拍出来糊成一团，干脆照着印象涂了一张傍晚的橘子海。",
     "reason": "插画中的太阳和倒影能对上，配文读起来像随手记录。",
-    "vendor": "谷歌"
+    "vendor": "真人"
   },
   {
     "id": "batch_x_tweet_1_1",
@@ -1565,7 +1565,7 @@
       // ============================================================
       // 5. STATE & DOM
       // ============================================================
-      const STORAGE_BANK_KEY = 'ai_radar_bank_v7_style';
+      const STORAGE_BANK_KEY = 'ai_radar_bank_v8_human';
       const LEGACY_VENDOR_BANK_KEY = 'ai_radar_bank_v5_vendors';
       const LEGACY_BANK_KEY = 'ai_radar_bank_v3_multi';
       const STORAGE_BEST_KEY = 'ai_radar_best_v1';
@@ -1677,7 +1677,7 @@
       function loadBankFromStorage() {
         try {
           const raw = localStorage.getItem(STORAGE_BANK_KEY);
-          const legacy = localStorage.getItem('ai_radar_bank_v6_vendors') || localStorage.getItem(LEGACY_VENDOR_BANK_KEY) || localStorage.getItem('ai_radar_bank_v4_models') || localStorage.getItem(LEGACY_BANK_KEY);
+          const legacy = localStorage.getItem('ai_radar_bank_v7_style') || localStorage.getItem('ai_radar_bank_v6_vendors') || localStorage.getItem(LEGACY_VENDOR_BANK_KEY) || localStorage.getItem('ai_radar_bank_v4_models') || localStorage.getItem(LEGACY_BANK_KEY);
           if (!raw && legacy) {
             const saved = JSON.parse(legacy);
             if (Array.isArray(saved) && saved.length > 0) {
@@ -1685,7 +1685,7 @@
               for (const item of saved) {
                 const standard = defaultById.get(item.id);
                 if (standard?.vendor) item.vendor = standard.vendor;
-                if (standard?.vendor === '谷歌' && !standard.isAI) item.reason = standard.reason;
+                if (standard?.vendor === '真人' && !standard.isAI) item.reason = standard.reason;
                 delete item.model;
               }
               const ids = new Set(saved.map((item) => item.id));
@@ -2154,8 +2154,8 @@
       }
 
       function answerSource(card) {
-        return '题库答案：' + (card.isAI ? 'AI 风格' : '拟真人风格') + ' · ' +
-          (card.vendor ? '来自' + card.vendor : '来源未记录') +
+        return '题库答案：' + (card.isAI ? 'AI 风格' : '真人风格') + ' · ' +
+          (card.vendor === '真人' ? '来自于真人' : card.vendor ? '来自' + card.vendor : '来源未记录') +
           (card.imageSource ? ' · 配图：' + card.imageSource : '');
       }
 
@@ -2180,7 +2180,7 @@
           AudioFX.correct(STATE.combo);
           spawnBurst(cx, cy, ['#1d6b4c', '#1c1b18', '#e5b84b'], 18);
 
-          DOM.feedbackStamp.textContent = c.isAI ? 'AI 风格' : '拟真人风格';
+          DOM.feedbackStamp.textContent = c.isAI ? 'AI 风格' : '真人风格';
           DOM.feedbackStamp.className = 'stamp-seal stamp-anim font-serif-cn font-bold text-lg mb-3 text-[#1d6b4c]';
           DOM.feedbackTitle.textContent = `判定正确 +${gained} 分` + (STATE.combo >= 3 ? ` · ${STATE.combo}连击` : '');
         } else {
@@ -2194,7 +2194,7 @@
 
           if (guessedAI && !c.isAI) {
             DOM.feedbackStamp.textContent = '风格判错';
-            DOM.feedbackTitle.textContent = '这题偏拟真人风格';
+            DOM.feedbackTitle.textContent = '这题偏真人风格';
           } else {
             DOM.feedbackStamp.textContent = '看走眼了';
             DOM.feedbackTitle.textContent = '这题偏 AI 风格';
@@ -2223,7 +2223,7 @@
         const acc = STATE.totalAnswered ? Math.round((STATE.correctCount / STATE.totalAnswered) * 100) : 0;
         if (STATE.totalAnswered === 0) return { tag: '未检', title: '还没开始就下线了', sub: '一条都没审视，属于赛博免疫体质。', rx: '建议至少刷几条再开诊断书。' };
         if (acc >= 88 && STATE.totalAnswered >= 6) return { tag: '清醒', title: '全科图灵测试官', sub: '无论是推文、README、网页还是知乎长文，都逃不过你的眼睛。', rx: '鉴伪功力已炉火纯青，偶尔也可以闭眼冲浪，不必每篇都做文本分析。' };
-        if (STATE.falseAICount >= 3 && STATE.falseAICount >= STATE.missedAICount) return { tag: '重度', title: '草木皆AI妄想症', sub: `本局有 ${STATE.falseAICount} 道拟真人风格题被判成了 AI 风格。`, rx: '建议放下放大镜，出门找真人唠两句，症状可缓解一半。' };
+        if (STATE.falseAICount >= 3 && STATE.falseAICount >= STATE.missedAICount) return { tag: '重度', title: '草木皆AI妄想症', sub: `本局有 ${STATE.falseAICount} 道真人风格题被判成了 AI 风格。`, rx: '建议放下放大镜，出门找真人唠两句，症状可缓解一半。' };
         if (STATE.missedAICount >= 3) return { tag: '易骗', title: '赛博天真体质', sub: `放过了 ${STATE.missedAICount} 份AI内容，容易被「赋能」「紫蓝渐变页」唬住。`, rx: '熟记AI高频套话与暗紫玻璃拟态网页特征，并养成数手指习惯。' };
         return { tag: '轻度', title: '轻度鉴AI强迫症', sub: '已经养成先查破绽再点赞的肌肉记忆，偶尔还是会被图文混排迷惑。', rx: '病情稳定，属于当代冲浪标准配置。' };
       }
@@ -2300,7 +2300,7 @@
           tagAns.className = q.isAI
             ? 'px-1.5 py-0.5 text-[10px] font-bold border border-[#c43627] text-[#c43627]'
             : 'px-1.5 py-0.5 text-[10px] font-bold border border-[#1d6b4c] text-[#1d6b4c]';
-          tagAns.textContent = q.vendor || (q.isAI ? 'AI 风格' : '拟真人风格');
+          tagAns.textContent = q.vendor || (q.isAI ? 'AI 风格' : '真人风格');
 
           const tagType = document.createElement('span');
           tagType.className = 'px-1.5 py-0.5 text-[10px] bg-[#f3efe6] text-[#575248] border border-[#d6cfc0]';
