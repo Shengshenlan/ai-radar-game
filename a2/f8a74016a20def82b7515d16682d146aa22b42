@@ -1,0 +1,14 @@
+index.html
+  h_a94fe95898998b 2364-2365,3012
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a2f8a74016a20def82b7515d16682d146aa22b42",
+  "prompts": {},
+  "humans": {
+    "h_a94fe95898998b": {
+      "author": "Lan Zhu <zhulan@changtianyun.com>"
+    }
+  }
+}
