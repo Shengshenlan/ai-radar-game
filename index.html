@@ -154,9 +154,6 @@
     </div>
 
     <div class="flex items-center gap-1.5 shrink-0">
-      <button id="btnBank" type="button" class="btn-paper px-2.5 py-1 text-xs font-semibold">
-        题库(<span id="headerBankCount">32</span>)
-      </button>
       <button id="btnPause" type="button" class="hidden btn-paper px-2.5 py-1 text-xs font-semibold">
         暂停
       </button>
@@ -2364,8 +2361,8 @@
       }
 
       function updateBankCounters() {
-        DOM.headerBankCount.textContent = String(STATE.bank.length);
-        DOM.startBankCount.textContent = String(STATE.bank.length);
+        if (DOM.headerBankCount) DOM.headerBankCount.textContent = String(STATE.bank.length);
+        if (DOM.startBankCount) DOM.startBankCount.textContent = String(STATE.bank.length);
       }
 
       STATE.bank = loadBankFromStorage();
@@ -3012,7 +3009,7 @@
         });
       }
 
-      DOM.btnBank.addEventListener('click', () => {
+      if (DOM.btnBank) DOM.btnBank.addEventListener('click', () => {
         AudioFX.click();
         if (STATE.phase === 'playing') {
           STATE.phase = 'paused';
