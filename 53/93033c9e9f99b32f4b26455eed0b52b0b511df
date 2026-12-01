@@ -1,0 +1,23 @@
+README.md
+  s_153a4cacf66f1c::t_85fc7f732b529f 1-29
+index.html
+  s_153a4cacf66f1c::t_96844d613fd395 1-2525
+questions.json
+  s_153a4cacf66f1c::t_612952db8f70b4 1-862
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5393033c9e9f99b32f4b26455eed0b52b0b511df",
+  "prompts": {},
+  "sessions": {
+    "s_153a4cacf66f1c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f57-0a62-7d60-8ef5-35d9d7612eb4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Lan Zhu <zhulan@changtianyun.com>"
+    }
+  }
+}
