@@ -1,0 +1,23 @@
+README.md
+  s_153a4cacf66f1c::t_4c5568e633b574 3,17
+index.html
+  s_153a4cacf66f1c::t_f78e5dd69eca03 184,256,309,397,709,719,729,769,779,789,865,884,903,947,958,969,1041,1053,1065,1568,1680,1688,2157-2158,2183,2197,2226,2303
+questions.json
+  s_153a4cacf66f1c::t_34092be2cb51de 40,50,60,100,110,120,196,215,234,278,289,300,372,384,396
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b7428763ddd1b409d8fcc018ba1ce4e9bd932674",
+  "prompts": {},
+  "sessions": {
+    "s_153a4cacf66f1c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f57-0a62-7d60-8ef5-35d9d7612eb4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Lan Zhu <zhulan@changtianyun.com>"
+    }
+  }
+}
