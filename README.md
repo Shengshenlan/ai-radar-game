@@ -4,7 +4,7 @@
 
 ## 开诊
 
-直接打开 `index.html` 可使用完整内置题库；页面样式仍依赖 Tailwind CDN，需要联网加载。通过 HTTP 运行时会读取同目录 `questions.json`，失败则用内置数据：
+直接打开 `index.html` 即可离线游玩（样式已编译至同目录 `tailwind.css`，无外部 CDN 依赖）。通过 HTTP 运行时会读取同目录 `questions.json`，失败则用内置数据：
 
 ```bash
 python3 -m http.server 8000
