@@ -8,6 +8,7 @@
   <style>
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     :root {
+      color-scheme: light;
       --paper: #f3efe6;
       --card: #fffdf8;
       --ink: #1c1b18;
@@ -32,6 +33,7 @@
     }
     .font-mono-cn {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-variant-numeric: tabular-nums;
     }
     .paper-box {
       background: var(--card);
@@ -133,18 +135,28 @@
     #blindReview { font-size: 12px; line-height: 1.7; padding: 10px 0; }
     #caseClosing { border: 1px dashed var(--red); padding: 14px; font-size: 13px; line-height: 2; }
     #btnReportClinic { margin-top: 10px; padding: 8px 12px; color: var(--red); }
+    /* Header icon-size buttons: visual size stays small, hit area reaches 32px. */
+    #btnPause, #btnSound, #btnHome { position: relative; }
+    #btnPause::after, #btnSound::after, #btnHome::after {
+      content: ""; position: absolute; left: 0; right: 0; top: 50%;
+      transform: translateY(-50%); height: max(100%, 32px);
+    }
     #artCanvas { touch-action: pan-y; }
     #feedCard { overflow-wrap: anywhere; }
     @media (max-width: 375px) { .blind-choice { padding: 7px; } .blind-text { font-size: 11px; max-height: 155px; } }
-    @media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation: none !important; transition: none !important; } }
+    @media (prefers-reduced-motion: reduce) {
+      *,*::before,*::after { animation: none !important; transition: none !important; }
+      /* The judgment stamp and progress bar carry meaning, not decoration:
+         keep them instant and complete rather than removing feedback. */
+      .stamp-anim { opacity: 1 !important; transform: rotate(-8deg) !important; }
+      #hudBar { transition: none !important; }
+    }
   </style>
 </head>
 <body class="flex flex-col items-center justify-between min-h-screen px-3 py-3 sm:py-5">
   <canvas id="fxCanvas" class="fixed inset-0 w-full h-full z-40"></canvas>
 
-  <div id="toastBox" class="toast-msg fixed top-4 left-1/2 -translate-x-1/2 z-50 px-4 py-2 bg-[#1c1b18] text-[#fffdf8] text-xs font-medium border border-[#1c1b18] opacity-0 pointer-events-none">
-    已复制
-  </div>
+  <div id="toastBox" role="status" aria-live="polite" aria-atomic="true" class="toast-msg fixed top-4 left-1/2 -translate-x-1/2 z-50 px-4 py-2 bg-[#1c1b18] text-[#fffdf8] text-xs font-medium border border-[#1c1b18] opacity-0 pointer-events-none"></div>
 
   <!-- Header -->
   <header class="w-full max-w-lg flex items-center justify-between gap-2 pb-2.5 border-b border-[#1c1b18]/25 z-20">
@@ -380,7 +392,7 @@
         </div>
       </div>
 
-      <div class="border-l-2 border-[#1c1b18] bg-[#faf6ed] px-3.5 py-2.5 text-xs text-[#3f3c35] leading-relaxed">
+      <div class="border border-[#d6cfc0] bg-[#faf6ed] px-3.5 py-2.5 text-xs text-[#3f3c35] leading-relaxed">
         <strong>医嘱：</strong><span id="resPrescription"></span>
       </div>
 
